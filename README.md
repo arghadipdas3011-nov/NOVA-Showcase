@@ -64,3 +64,16 @@ Developed by **Arghadip Das**.
 
 - GitHub Showcase: https://github.com/arghadipdas3011-nov/NOVA-Showcase
 - Main Project: Private Repository
+- ## 📱 NOVA App Screenshots
+
+### Home
+![NOVA Home](home.webp)
+
+### My Universe
+![NOVA My Universe](my-universe.webp)
+
+### AI Assistant
+![NOVA AI Assistant](ai-assistant.webp)
+
+### Discover
+![NOVA Discover](discover.webp)
